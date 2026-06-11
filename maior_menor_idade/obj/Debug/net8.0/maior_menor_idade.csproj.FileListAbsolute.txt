@@ -1,0 +1,14 @@
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\bin\Debug\net8.0\maior_menor_idade.exe
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\bin\Debug\net8.0\maior_menor_idade.deps.json
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\bin\Debug\net8.0\maior_menor_idade.runtimeconfig.json
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\bin\Debug\net8.0\maior_menor_idade.dll
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\bin\Debug\net8.0\maior_menor_idade.pdb
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.AssemblyInfoInputs.cache
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.AssemblyInfo.cs
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.csproj.CoreCompileInputs.cache
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.dll
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\refint\maior_menor_idade.dll
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.pdb
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\maior_menor_idade.genruntimeconfig.cache
+C:\Users\Guilherme\guilherme_pc\programacao\C#\maior_menor_idade\obj\Debug\net8.0\ref\maior_menor_idade.dll
